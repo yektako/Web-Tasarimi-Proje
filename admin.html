@@ -60,7 +60,7 @@
     <!--begin::Accessibility Features-->
     <!-- Skip links will be dynamically added by accessibility.js -->
     <meta name="supported-color-schemes" content="light dark" />
-    <link rel="preload" href="./css/adminlte.css" as="style" />
+    <link rel="preload" href="css/adminlte.css" as="style" />
     <!--end::Accessibility Features-->
 
     <!--begin::Fonts-->
@@ -91,7 +91,7 @@
     <!--end::Third Party Plugin(Bootstrap Icons)-->
 
     <!--begin::Required Plugin(AdminLTE)-->
-    <link rel="stylesheet" href="./css/adminlte.css" />
+    <link rel="stylesheet" href="css/adminlte.css" />
     <!--end::Required Plugin(AdminLTE)-->
   </head>
   <!--end::Head-->
@@ -629,23 +629,24 @@
                 
                 <div class="card" style="margin-bottom: 50px;">
                   <div class="card-header">Yeni Duyuru</div>
-                    <div class="card-body">
-                      <div>
-                        <label for="title">Başlık</label>
-                      </div>
-                      <div style="margin-bottom: 20px;">
-                        <input type="text" id="title" name="title">
-                      </div>
-                      <div>
-                        <label for="description">Açıklama</label>
-                      </div>
-                      <div style="margin-bottom: 20px;">
-                        <textarea rows="5" cols="80" id="description"></textarea>
-                      </div>
-                      <div>Dosya ekle:
-                        <input type="file" id="myfile" name="myfile">
-                      </div>
+                  <div class="card-body">
+                    <div>
+                      <label for="title">Başlık</label>
                     </div>
+                    <div style="margin-bottom: 20px;">
+                      <input type="text" id="title" name="title">
+                    </div>
+                    <div>
+                      <label for="description">Açıklama</label>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                      <textarea rows="5" cols="80" id="description"></textarea>
+                    </div>
+                    <div>Dosya ekle:
+                      <input type="file" id="myfile" name="myfile">
+                    </div>
+                  </div>
+                  <div class="card-footer"> <button type="submit">Duyuru Oluştur</button> </div>
                 </div>
 
                 <!--begin::Card-->
