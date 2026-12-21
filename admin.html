@@ -221,7 +221,7 @@
                     aria-pressed="false"
                   >
                     <i class="bi bi-sun-fill me-2"></i>
-                    Light
+                    Beyaz
                     <i class="bi bi-check-lg ms-auto d-none"></i>
                   </button>
                 </li>
@@ -233,7 +233,7 @@
                     aria-pressed="false"
                   >
                     <i class="bi bi-moon-fill me-2"></i>
-                    Dark
+                    Siyah
                     <i class="bi bi-check-lg ms-auto d-none"></i>
                   </button>
                 </li>
@@ -245,7 +245,7 @@
                     aria-pressed="true"
                   >
                     <i class="bi bi-circle-half me-2"></i>
-                    Auto
+                    Otomatik
                     <i class="bi bi-check-lg ms-auto d-none"></i>
                   </button>
                 </li>
@@ -257,11 +257,11 @@
             <li class="nav-item dropdown user-menu">
               <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
                 <img
-                  src="./assets/img/user2-160x160.jpg"
+                  src="images/avatar.png"
                   class="user-image rounded-circle shadow"
-                  alt="Alexander Pierce"
+                  alt="Administrator"
                 />
-                <span class="d-none d-xl-inline">Alexander Pierce</span>
+                <span class="d-none d-xl-inline">Administrator</span>
               </a>
               <ul class="dropdown-menu dropdown-menu-lg dropdown-menu-end">
                 <!--begin::User Image-->
@@ -269,11 +269,10 @@
                   <img
                     src="./assets/img/user2-160x160.jpg"
                     class="rounded-circle shadow"
-                    alt="Alexander Pierce"
+                    alt="Administrator"
                   />
                   <p>
-                    Alexander Pierce - Web Developer
-                    <small>Member since Nov. 2023</small>
+                    Administrator
                   </p>
                 </li>
                 <!--end::User Image-->
@@ -282,13 +281,13 @@
                   <!--begin::Row-->
                   <div class="row">
                     <div class="col-4 text-center">
-                      <a href="#">Followers</a>
+                      <a href="#">Bilgi</a>
                     </div>
                     <div class="col-4 text-center">
-                      <a href="#">Sales</a>
+                      <a href="#">Mesajlar</a>
                     </div>
                     <div class="col-4 text-center">
-                      <a href="#">Friends</a>
+                      <a href="#">Ayarlar</a>
                     </div>
                   </div>
                   <!--end::Row-->
@@ -296,14 +295,14 @@
                 <!--end::Menu Body-->
                 <!--begin::Menu Footer-->
                 <li class="user-footer">
-                  <a href="#" class="btn btn-outline-secondary">Profile</a>
+                  <a href="#" class="btn btn-outline-secondary">Profil</a>
                   <!--
               Sign out with a POST, never a GET link: in your app, wrap this
               button in <form method="post" action="/logout"> with your CSRF
               token. It is a plain button here because the static demo host
               rejects POST requests.
             -->
-                  <button type="button" class="btn btn-outline-danger float-end">Sign out</button>
+                  <button type="button" class="btn btn-outline-danger float-end">Çıkış yap</button>
                 </li>
                 <!--end::Menu Footer-->
               </ul>
@@ -337,7 +336,7 @@
         <!--end::Sidebar Brand-->
         <!--begin::Sidebar Search-->
         <div class="sidebar-search" role="search">
-          <label for="sidebar-search-input" class="visually-hidden">Filter menu</label>
+          <label for="sidebar-search-input" class="visually-hidden">Filtre</label>
           <input
             type="search"
             id="sidebar-search-input"
@@ -348,7 +347,7 @@
             data-lte-target="#navigation"
           />
           <p class="fs-7 text-secondary mt-2 mb-0" data-lte-search-empty role="status" hidden>
-            No matching pages.
+            Sayfa bulunamadı.
           </p>
         </div>
         <!--end::Sidebar Search-->
@@ -627,7 +626,27 @@
             <!--begin::Row-->
             <div class="row">
               <div class="col-12">
-
+                
+                <div class="card" style="margin-bottom: 50px;">
+                  <div class="card-header">Yeni Duyuru</div>
+                    <div class="card-body">
+                      <div>
+                        <label for="title">Başlık</label>
+                      </div>
+                      <div style="margin-bottom: 20px;">
+                        <input type="text" id="title" name="title">
+                      </div>
+                      <div>
+                        <label for="description">Açıklama</label>
+                      </div>
+                      <div style="margin-bottom: 20px;">
+                        <textarea rows="5" cols="80" id="description"></textarea>
+                      </div>
+                      <div>Dosya ekle:
+                        <input type="file" id="myfile" name="myfile">
+                      </div>
+                    </div>
+                </div>
 
                 <!--begin::Card-->
                 <div class="card">
