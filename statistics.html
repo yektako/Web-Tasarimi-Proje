@@ -207,13 +207,21 @@
     </div>
     <!-- End All Title Box -->
     
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-6 col-sm-4">
-                <canvas id="chart-1"></canvas>
+    <div class="about-box-main">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-sm-4">
+                    <h1>Yıllık Fidan Üretimimiz</h1>
+                    <canvas id="chart-1"></canvas>
+                </div>
+                <div class="col-lg-6 col-sm-4">
+                    <h1>Yetiştirdiğimiz Fidan Çeşitleri</h1>
+                    <canvas id="chart-2"></canvas>
+                </div>
             </div>
         </div>
     </div>
+    
 
     <!-- Start Instagram Feed  -->
     <div class="instagram-box">
@@ -423,6 +431,27 @@
                 data: [224, 244, 268, 330, 305, 380, 451, 490],
                 borderWidth: 1,
                 backgroundColor: '#33AA33',
+            }]
+            },
+            options: {
+            scales: {
+                y: {
+                beginAtZero: true
+                }
+            }
+            }
+        });
+        const ctx2 = document.getElementById('chart-2');
+
+        new Chart(ctx2, {
+            type: 'bar',
+            data: {
+            labels: ['Kiraz', 'Erik', 'Elma', 'Kayısı', 'Armut', 'Zeytin'],
+            datasets: [{
+                label: 'Fidan Türleri',
+                data: [144, 299, 133, 66, 99, 188],
+                borderWidth: 1,
+                backgroundColor: '#55BB22',
             }]
             },
             options: {
